@@ -1,0 +1,66 @@
+.control-panel {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.control-group {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.control-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #fff;
+  flex: 1;
+  min-width: 150px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.control-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.control-btn:not(:disabled):hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.control-btn:not(:disabled):active {
+  transform: translateY(-1px);
+}
+
+.btn-start {
+  background: linear-gradient(135deg, #2ecc71, #27ae60);
+}
+
+.btn-stop {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+}
+
+.btn-record {
+  background: linear-gradient(135deg, #3498db, #2980b9);
+}
+
+.btn-stop-rec {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+}
+
+.btn-clear {
+  background: linear-gradient(135deg, #f39c12, #e67e22);
+}
+
+.btn-download {
+  background: linear-gradient(135deg, #9b59b6, #8e44ad);
+}
